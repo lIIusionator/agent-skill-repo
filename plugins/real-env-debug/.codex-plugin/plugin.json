@@ -1,0 +1,43 @@
+{
+  "name": "real-env-debug",
+  "version": "1.0.1",
+  "description": "Makes Codex debug desktop AI agents with evidence from the real Windows environment: environment check, step logging, parser replay, one change at a time.",
+  "author": {
+    "name": "Yaccho"
+  },
+  "license": "MIT",
+  "keywords": [
+    "debugging",
+    "windows",
+    "computer-vision",
+    "agent",
+    "sandbox"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Real-Env Debug",
+    "shortDescription": "Debug Windows desktop agents",
+    "longDescription": "Investigate a Windows desktop agent using environment checks, step-by-step traces, and parser replay. Check whether the current process can access the interactive desktop, test screen capture and pointer coordinates, inspect GPU support, and check local model server availability. The tools write diagnostic reports and traces to project files. Saving a screenshot is optional.",
+    "developerName": "Lunaris",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Set up real-env-debug in this project",
+      "Run env_check and tell me what you can verify",
+      "Debug why the agent can't open Notepad"
+    ],
+    "brandColor": "#22C55E",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo.png",
+    "websiteURL": "https://github.com/lIIusionator/agent-skill-repo#real-env-debug",
+    "supportURL": "https://github.com/lIIusionator/agent-skill-repo/issues",
+    "privacyPolicyURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/TERMS.md"
+  },
+  "repository": "https://github.com/lIIusionator/agent-skill-repo",
+  "homepage": "https://github.com/lIIusionator/agent-skill-repo#real-env-debug"
+}

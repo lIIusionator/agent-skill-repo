@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Agentic Loopself loop and verification mark">
+  <rect x="8" y="8" width="496" height="496" rx="120" fill="#0F172A"/>
+  <path d="M368 174A142 142 0 0 0 116 216" fill="none" stroke="#5EEAD4" stroke-width="38" stroke-linecap="round"/>
+  <path d="M83 184 114 235 163 204" fill="none" stroke="#5EEAD4" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M144 338A142 142 0 0 0 396 296" fill="none" stroke="#60A5FA" stroke-width="38" stroke-linecap="round"/>
+  <path d="M429 328 398 277 349 308" fill="none" stroke="#60A5FA" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202 255 240 293 310 219" fill="none" stroke="#5EEAD4" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "name": "agent-skill-repo",
+  "interface": {
+    "displayName": "Agent Skill Repo"
+  },
+  "plugins": [
+    {
+      "name": "arena-skill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arena-skill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "agentic-loopself",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agentic-loopself"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "real-env-debug",
+      "source": {
+        "source": "local",
+        "path": "./plugins/real-env-debug"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

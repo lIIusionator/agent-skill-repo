@@ -1,0 +1,55 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Lunaris"
+  },
+  "description": "A practical coding workflow that checks requirements, implements focused changes, and repairs failures using real test evidence.",
+  "keywords": [
+    "coding",
+    "debugging",
+    "testing",
+    "verification"
+  ],
+  "name": "agentic-loopself",
+  "version": "1.0.1",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#0F766E",
+        "brandColorDark": "#5EEAD4",
+        "capabilities": [],
+        "category": "Developer Tools",
+        "composerIcon": "./assets/icon-light.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "defaultPrompt": [
+          "Use Agentic Loopself to implement this task and report the checks you actually ran.",
+          "Debug this failure, add a focused regression check, and verify the fix.",
+          "Review this design's assumptions, invariants, and likely failure modes."
+        ],
+        "developerName": "Lunaris",
+        "displayName": "Agentic Loopself",
+        "logo": "./assets/icon-light.png",
+        "logoDark": "./assets/icon-dark.png",
+        "longDescription": "Turn coding requirements into focused implementations with explicit assumptions, relevant failure checks, and an evidence-based test-and-fix loop. Scale planning and verification to the change, preserve meaningful tests, and report exactly what was run and what remains unverified. Uses the host's existing tools and execution environment; does not include a separate runtime or guarantee correctness.",
+        "shortDescription": "Plan, build, test, refine",
+        "websiteURL": "https://github.com/lIIusionator/agent-skill-repo#agentic-loopself",
+        "supportURL": "https://github.com/lIIusionator/agent-skill-repo/issues",
+        "privacyPolicyURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/TERMS.md"
+      },
+      "review": {
+        "prompts": [
+          "Use Agentic Loopself to review this Python function. def first(items): return items[0]. The caller expects None for an empty list. Propose and verify the smallest fix."
+        ],
+        "commerce": false,
+        "commerce_description": "The plugin has no billing or purchase flow."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Adds light and dark PNG listing icons and updates the public plugin metadata."
+      }
+    }
+  },
+  "repository": "https://github.com/lIIusionator/agent-skill-repo",
+  "homepage": "https://github.com/lIIusionator/agent-skill-repo#agentic-loopself"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arena-skill",
+  "version": "1.0.1",
+  "description": "A Codex port of Jake Schincariol's Arena. Independent agents solve the same task with different strategies, revise their answers after critique, and compete in a judged bracket.",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/lIIusionator/agent-skill-repo#arena",
+  "repository": "https://github.com/lIIusionator/agent-skill-repo",
+  "license": "MIT",
+  "keywords": [
+    "arena",
+    "subagents",
+    "tournament",
+    "multi-agent"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Arena",
+        "shortDescription": "Compare competing answers",
+        "longDescription": "Give agents different strategy cards for the same task. An independent judge scores each pair of revised answers. Arena returns the winner and records the bracket in your workspace.",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Use Arena with 2 competitors to compare two answers to my task.",
+        "logo": "./assets/arena.png",
+        "composerIcon": "./assets/arena.png",
+        "developerName": "Lunaris",
+        "websiteURL": "https://github.com/lIIusionator/agent-skill-repo#arena",
+        "supportURL": "https://github.com/lIIusionator/agent-skill-repo/issues",
+        "privacyPolicyURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/TERMS.md"
+      },
+      "review": {
+        "prompts": [
+          "Use Arena with 2 competitors and seed 7 to write a 12-word welcome message for a community garden. Show the winning message."
+        ],
+        "commerce": false,
+        "commerce_description": "The plugin has no billing or purchase flow."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Public Codex release of the Arena port with a tournament skill, Windows-compatible bracket helper, and PNG listing icon."
+      }
+    }
+  }
+}

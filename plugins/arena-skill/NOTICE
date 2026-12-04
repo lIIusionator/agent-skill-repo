@@ -1,0 +1,7 @@
+Arena for Codex is adapted from Arena by Jake Schincariol.
+
+Upstream source: https://github.com/Jakeschincariol/arena-skill
+Public Codex distribution: https://github.com/lIIusionator/agent-skill-repo
+
+The Codex distribution adapts the orchestration instructions and command-line
+helper for Codex and Windows. The upstream MIT license is included in LICENSE.

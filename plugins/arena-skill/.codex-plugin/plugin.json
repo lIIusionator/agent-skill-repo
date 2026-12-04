@@ -1,0 +1,34 @@
+{
+  "name": "arena-skill",
+  "version": "1.0.1",
+  "description": "A Codex port of Jake Schincariol's Arena. Independent agents solve the same task with different strategies, revise their answers after critique, and compete in a judged bracket.",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/lIIusionator/agent-skill-repo#arena",
+  "repository": "https://github.com/lIIusionator/agent-skill-repo",
+  "license": "MIT",
+  "keywords": [
+    "arena",
+    "subagents",
+    "tournament",
+    "multi-agent"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Arena",
+    "shortDescription": "Compare competing answers",
+    "longDescription": "Give agents different strategy cards for the same task. An independent judge scores each pair of revised answers. Arena returns the winner and records the bracket in your workspace.",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use Arena with 2 competitors to compare two answers to my task.",
+    "logo": "./assets/arena.png",
+    "composerIcon": "./assets/arena.png",
+    "developerName": "Lunaris",
+    "websiteURL": "https://github.com/lIIusionator/agent-skill-repo#arena",
+    "supportURL": "https://github.com/lIIusionator/agent-skill-repo/issues",
+    "privacyPolicyURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/lIIusionator/agent-skill-repo/blob/main/TERMS.md"
+  }
+}
